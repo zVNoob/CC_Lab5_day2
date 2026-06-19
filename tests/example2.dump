@@ -1,0 +1,22 @@
+  J 1
+  INT 5
+  LA 0,4
+  RI
+  ST
+  LV 0,4
+  LV 0,4
+  LC 2
+  DV
+  LC 2
+  ML
+  SB
+  LC 0
+  EQ
+  FJ 18
+  LC 69
+  WRC
+  J 20
+  LC 79
+  WRC
+  WLN
+  HL

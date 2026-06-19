@@ -1,0 +1,11 @@
+Program TestProc;
+  Var n: Integer;
+  Procedure Print(n: Integer);
+  Begin
+    Call WriteI(n);
+    Call WriteLN;
+  End;
+Begin
+  n := 42;
+  Call Print(n);
+End.

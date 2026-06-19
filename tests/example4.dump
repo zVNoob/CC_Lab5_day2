@@ -1,0 +1,36 @@
+  J 1
+  INT 7
+  LA 0,4
+  RI
+  ST
+  LA 0,6
+  LC 0
+  ST
+  LA 0,5
+  CV
+  LC 1
+  ST
+  CV
+  LI
+  LV 0,4
+  LE
+  FJ 31
+  LA 0,6
+  LV 0,6
+  LV 0,5
+  AD
+  ST
+  CV
+  CV
+  LI
+  LC 1
+  AD
+  ST
+  CV
+  LI
+  J 14
+  DCT 1
+  LV 0,6
+  WRI
+  WLN
+  HL

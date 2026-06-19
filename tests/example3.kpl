@@ -1,0 +1,10 @@
+Program Example3;
+  Var arr: Array(.5.) Of Integer;
+      i: Integer;
+Begin
+  arr(.0.) := 42;
+  arr(.1.) := 7;
+  i := arr(.0.) - arr(.1.);
+  Call WriteI(i);
+  Call WriteLN;
+End.

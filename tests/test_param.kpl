@@ -1,0 +1,9 @@
+Program TestParam;
+  Function Double(x: Integer): Integer;
+  Begin
+    Double := x * 2
+  End;
+Begin
+  Call WriteI(Double(5));
+  Call WriteLN;
+End.
